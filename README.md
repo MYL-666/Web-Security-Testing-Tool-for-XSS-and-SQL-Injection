@@ -85,4 +85,4 @@ A lightweight Python-based web security testing tool designed for controlled env
 
 ## Dashboard Preview
 
-![Dashboard](screenshots/dashboard.png)
+<img src="./screenshots/dashboard.png" width="700"/>
