@@ -25,12 +25,12 @@ def save_report(findings, target_url, output_path='results/report.json'):
     report={
         'Target':target_url,
         'Summary':{
-            'Total_issue_found':len(findings),
+            'Total issues found':len(findings),
             'Most frequent vulnerability type': f'{max_v[0]} appears {max_v[1]} times',
             'Most frequent detected payload':f'{max_p[0]} appears {max_p[1]} times',
             'Most frequent severity': f'{max_s[0]} appears {max_s[1]} times'
         },
-        'Fidings':findings
+        'Findings':findings
     }
 
     with open(output_path, 'w') as f:

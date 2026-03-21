@@ -82,3 +82,7 @@ A lightweight Python-based web security testing tool designed for controlled env
 - Practical experience with HTTP request manipulation and session handling
 - Implementation of a modular security scanning pipeline
 - Experience with CLI-based tool development
+
+## Dashboard Preview
+
+![Dashboard](./screenshots/dashboard.png)

@@ -1,32 +1,28 @@
 {
-  "Target": "http://localhost:8080/vulnerabilities/sqli",
+  "Target": [
+    "http://localhost:8080/vulnerabilities/sqli",
+    "http://localhost:8080/vulnerabilities/xss_r/"
+  ],
   "Summary": {
-    "Total_issue_found": 3,
-    "Most frequent vulnerability type": "SQL Injection appears 3 times",
-    "Most frequent detected payload": "' OR '1'='1 appears 1 times",
-    "Most frequent severity": "High appears 3 times"
+    "Total issues found": 2,
+    "Most frequent vulnerability type": "SQL Injection appears 1 times",
+    "Most frequent detected payload": "Unknown appears 2 times",
+    "Most frequent severity": "High appears 1 times"
   },
   "Findings": [
     {
       "type": "SQL Injection",
       "target": "http://localhost:8080/vulnerabilities/sqli",
-      "payload": "' OR '1'='1",
+      "payloads": ["' OR '1'='1", "' UNION SELECT NULL--", "1' OR '1'=1"],
       "evidence": "Detected error: mysql",
       "severity": "High"
     },
     {
-      "type": "SQL Injection",
-      "target": "http://localhost:8080/vulnerabilities/sqli",
-      "payload": "' UNION SELECT NULL--",
-      "evidence": "Detected error: sql syntax",
-      "severity": "High"
-    },
-    {
-      "type": "SQL Injection",
-      "target": "http://localhost:8080/vulnerabilities/sqli",
-      "payload": "1' OR '1'=1",
-      "evidence": "Detected error: sql syntax",
-      "severity": "High"
+      "type": "Reflected XSS",
+      "target": "http://localhost:8080/vulnerabilities/xss_r/",
+      "payloads": ["<script>alert(1)</script>", "<img src=x onerror=alert(1)>"],
+      "evidence": "Payload reflected in response body",
+      "severity": "Medium"
     }
   ]
 }

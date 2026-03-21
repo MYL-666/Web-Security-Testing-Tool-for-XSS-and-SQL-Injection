@@ -71,3 +71,18 @@ td {
   color: rgb(152, 152, 252) !important;
   background-color: rgba(152, 152, 252, 0.385);
 }
+.payload-item {
+  margin-bottom: 6px;
+  padding: 6px 8px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 6px;
+  font-family: monospace;
+  word-break: break-all;
+}
+.summary-card {
+  width: 100%;
+  display: flex;
+  gap: 10px;
+  justify-content: space-evenly;
+  margin-bottom: 20px;
+}
