@@ -34,26 +34,6 @@ def get_forms(session,url):
         forms=soup.find_all('form')
         print(f'Found {len(forms)} forms\n')
 
-
-        # for i, form in enumerate(forms, start=1):
-        #     print(f'------- This is Form {i} -------')
-
-        #     # Get the action and method of the form
-        #     action=form.get('action')
-        #     method=form.get('method','get').lower()
-
-        #     print(f'Action: {action}')
-        #     print(f'Method: {method}')
-
-        #     inputs=form.find_all('input')
-        #     for input_tag in inputs:
-        #         name=input_tag.get('name')
-        #         if name is None:
-        #             continue
-
-        #         input_type=input_tag.get('type','text')
-        #         print(f'Input: name={name}, type={input_type}')
-
         return forms
 
     except Exception as e:

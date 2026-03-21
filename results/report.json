@@ -1,0 +1,32 @@
+{
+    "Target": "http://localhost:8080/vulnerabilities/sqli",
+    "Summary": {
+        "Total_issue_found": 3,
+        "Most frequent vulnerability type": "SQL Injection appears 3 times",
+        "Most frequent detected payload": "' OR '1'='1 appears 1 times",
+        "Most frequent severity": "High appears 3 times"
+    },
+    "Fidings": [
+        {
+            "type": "SQL Injection",
+            "target": "http://localhost:8080/vulnerabilities/sqli",
+            "payload": "' OR '1'='1",
+            "evidence": "Detected error: mysql",
+            "severity": "High"
+        },
+        {
+            "type": "SQL Injection",
+            "target": "http://localhost:8080/vulnerabilities/sqli",
+            "payload": "' UNION SELECT NULL--",
+            "evidence": "Detected error: sql syntax",
+            "severity": "High"
+        },
+        {
+            "type": "SQL Injection",
+            "target": "http://localhost:8080/vulnerabilities/sqli",
+            "payload": "1' OR '1'=1",
+            "evidence": "Detected error: sql syntax",
+            "severity": "High"
+        }
+    ]
+}
